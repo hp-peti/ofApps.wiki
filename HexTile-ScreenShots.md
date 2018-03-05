@@ -6,11 +6,11 @@
 
 ![2](https://i.imgur.com/kMawqRx.jpg)
 
-- 3D effect and other colours
+- 3D effect with black and grey
 
 ![3](https://i.imgur.com/kciI6ms.jpg)
 
-- 3D effect, randomness and colours
+- Randomness
 
 ![4](https://i.imgur.com/qtuwqK2.jpg)
 
